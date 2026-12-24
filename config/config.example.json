@@ -1,0 +1,5 @@
+{
+  "mysql": { "host": "localhost", "port": 3306, "database": "novamart_etl", "user": "root", "password": "CHANGE_ME" },
+  "paths": { "raw_dir": "data/raw", "staging_dir": "data/staging", "processed_dir": "data/processed", "rejected_dir": "data/rejected", "audit_dir": "data/audit", "logs_dir": "logs" },
+  "pipeline": { "required_sales_columns": ["order_id","order_date","customer_id","product_id","store_id","quantity","unit_price","discount"] }
+}

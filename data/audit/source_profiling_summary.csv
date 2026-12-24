@@ -1,0 +1,5 @@
+dataset,row_count,column_count,null_cells,duplicate_rows
+sales_orders,3,8,0,0
+customers,2,4,0,0
+products,2,4,0,0
+stores,2,4,0,0
