@@ -16,6 +16,52 @@
 The **NovaMart Automated ETL Pipeline** is a retail data engineering project designed to extract, validate, clean, transform, and load retail sales data from multiple CSV source files into a structured MySQL database.
 
 The project simulates a real-world retail data integration scenario in which data arrives in separate batches and may contain missing values, duplicate records, invalid dates, incorrect numeric values, and inconsistent references.
+## Pipeline Architecture – Day 4: NovaMart ETL
+
+```text
+          SOURCE CSVs + CONFIG
+  sales_orders.csv | customers.csv
+  products.csv     | stores.csv
+             config.json
+                  |
+                  v
+             PYTHON ETL
+  --------------------------------
+  Extract   : Read and profile CSVs
+  Validate  : Check rules and IDs
+  Transform : Clean, join, calculate
+  Load      : Staging and upsert
+  Log       : Run ID, status, counts
+  --------------------------------
+                  |
+                  v
+           STAGING / CLEAN
+  Clean CSVs + rejected records
+         with rejection reasons
+                  |
+                  v
+        MYSQL: NovaMart_ETL_DB
+  customers | products | stores
+  sales | sales_staging
+  etl_run_log | rejected_records
+                  |
+                  v
+           VALIDATION CHECKS
+  Row counts | Duplicates | Totals
+          Safe rerun on failure
+                  |
+                  v
+               REPORTING
+  SQL queries | Quality scorecard
+  Run summary | Final sales dataset
+```
+
+### Team Responsibilities
+- **Poojita:** Extraction and profiling
+- **Trisha:** Validation and transformation
+- **Kavya:** MySQL and incremental loading
+- **Twinkle:** Monitoring, reconciliation and recovery
+
 
 The pipeline uses a staging-based processing approach to validate incoming records before loading accepted data into the target database.
 
