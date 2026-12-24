@@ -1,0 +1,58 @@
+customer_id,customer_name,email,city,registration_date
+C001,Ananya Iyer,ananya.iyer1@example.com,Delhi,2025-03-19
+C002,Vivaan Reddy,vivaan.reddy2@example.com,Bengaluru,2026-01-02
+C003,Diya Gupta,diya.gupta3@example.com,bangalore,2023-04-29
+C004,Rohan Verma,invalid-email,Mumbai,2023-06-26
+C005,Sneha Reddy,sneha.reddy5@example.com,Bengaluru,2024-05-07
+C006,Divya Banerjee,divya.banerjee6@example.com,BENGALURU,2023-05-02
+C007,Nisha Nair,nisha.nair7@example.com,Delhi,2024-04-02
+C008,Imran Gupta,no_at_symbol.com,Pune,2023-05-07
+C009,Nisha Das,nisha.das9@example.com,  mumbai,2023-04-12
+C010,  VIVAAN PILLAI,vivaan.pillai10@example.com,Hyderabad,2023-09-30
+C011,Sneha Iyer,sneha.iyer11@example.com,Pune,2023-08-30
+C012,Vikram Pillai,vikram.pillai12@example.com,Bombay,2024-01-06
+C013,Nisha Gupta,,Hyderabad,2024-01-20
+C014,Arjun Pillai,arjun.pillai14@example.com,Pune,2023-05-09
+C015,Vivaan Mehta,vivaan.mehta15@example.com,CHENNAI,2024-02-26
+C016,Farah Pillai,farah.pillai16@example.com,Kolkata,2025-05-25
+C017,Ananya Khan,ananya.khan17@example.com,Hyderabad,2025-07-17
+C018,Vikram Shah,name@@example.com,Delhi,2024-01-04
+C019,Harpreet Shah,harpreet.shah19@example.com,Pune,2023-06-17
+C020,Vikram Kulkarni,vikram.kulkarni20@example.com,Hyderabad,2025-10-10
+C021,Maria Khan,maria.khan21@example.com,new delhi,2024-08-12
+C022,Aditya Nair,aditya.nair22@example.com,Mumbai,2025-11-14
+C023,,krishna.rao23@example.com,Mumbai,2023-11-08
+C024,Sneha Verma,sneha.verma24@example.com,Kolkata,2023-06-08
+C025,Divya Gupta,divya.gupta25@example.com,Hyderabad,2024-10-04
+C026,Joseph Menon,joseph.menon26@example.com,Pune,2025-10-14
+C027,Simran Khan,simran.khan27@example.com,Kolkata,2023-05-21
+C028,Aditya Singh,aditya.singh28@example.com,Delhi,2025-08-28
+C029,Farah Reddy,farah.reddy29@example.com,Delhi,2023-05-05
+C030,Joseph Kumar,joseph.kumar30@example.com,Hyderabad,2025-07-01
+C031,Joseph Das,joseph.das31@example.com,,2024-12-11
+C032,Kavya Menon,kavya.menon32@example.com,Pune,2023-12-11
+C033,Arjun Joshi,arjun.joshi33@example.com,Chennai,2023-05-01
+C034,Harpreet Kumar,harpreet.kumar34@example.com,Delhi,2023-09-22
+C035,Karthik Das,karthik.das35@example.com,Kolkata,2025-03-11
+C036,Meera Reddy,meera.reddy36@example.com,Mumbai,2023-12-07
+C037,Priya Pillai,priya.pillai37@example.com,Chennai,2024-07-23
+C038,Suresh Banerjee,suresh.banerjee38@example.com,Delhi,2024-07-24
+C039,Sneha Menon,sneha.menon39@example.com,Chennai,2025-02-18
+C040,Sai Reddy,sai.reddy40@example.com,Chennai,2023-12-27
+C041,Karthik Shah,karthik.shah41@example.com,Mumbai,15/03/2025
+C042,Suresh Gupta,suresh.gupta42@example.com,Hyderabad,
+C043,Vikram Sharma,vikram.sharma43@example.com,Mumbai,2023-10-26
+C044,Divya Menon,divya.menon44@example.com,Chennai,2024-10-14
+C045,Joseph Kulkarni,joseph.kulkarni45@example.com,Mumbai,2023-04-21
+C046,Manoj Pillai,manoj.pillai46@example.com,Mumbai,2025-03-14
+C047,Priya Das,priya.das47@example.com,Mumbai,2023-08-01
+C048,Imran Das,imran.das48@example.com,Chennai,2023-05-08
+C049,Aditya Patel,aditya.patel49@example.com,Chennai,2025-06-21
+C050,Arjun Rao,arjun.rao50@example.com,Bengaluru,2023-04-18
+C051,Aarav Gupta,aarav.gupta51@example.com,Pune,2023-11-06
+C052,Arjun Menon,arjun.menon52@example.com,Bengaluru,2023-02-22
+C053,Lakshmi Patel,lakshmi.patel53@example.com,Chennai,2025-02-09
+C054,Imran Singh,imran.singh54@example.com,Pune,2024-12-12
+C055,Diya Joshi,diya.joshi55@example.com,Bengaluru,2023-09-09
+C001,Ananya Iyer,ananya.iyer1@example.com,Delhi,2025-03-19
+C005,Sneha Reddy,updated.sneha.reddy5@example.com,Bengaluru,2024-05-07
