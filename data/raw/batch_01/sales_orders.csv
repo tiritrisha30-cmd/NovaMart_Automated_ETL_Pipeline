@@ -1,3 +1,0 @@
-order_id,order_date,customer_id,product_id,store_id,quantity,unit_price,discount
-O1001,2026-12-01,C001,P001,S01,2,1200,100
-O1002,2026-12-02,C002,P002,S02,1,850,0
