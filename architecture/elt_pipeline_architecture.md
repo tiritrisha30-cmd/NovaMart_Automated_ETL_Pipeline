@@ -40,3 +40,11 @@
         |
         v
     SQL ANALYSIS
+
+
+
+
+
+
+
+    
