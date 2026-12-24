@@ -1,0 +1,33 @@
+store_id,store_name,city,region
+ST001,NovaMart Bengaluru Central,Bengaluru,South
+ST002,NovaMart Chennai Mall Road,chennai ,South
+ST003,NovaMart Hyderabad Tech Park,Hyderabad,South
+ST004,NovaMart Kochi Market Square,Kochi,South
+ST005,NovaMart Mumbai Railway Colony,MUMBAI,West
+ST006,NovaMart Pune Lakeside,Pune,West
+ST007,NovaMart Ahmedabad Airport Road,Ahmedabad,West
+ST008,NovaMart Delhi High Street,Delhi, north
+ST009,NovaMart Jaipur Central,Jaipur,North
+ST010,NovaMart Chandigarh Mall Road,Chandigarh,North
+ST011,NovaMart Kolkata Tech Park,calcutta,East
+ST012,NovaMart Bhubaneswar Market Square,Bhubaneswar,East
+ST013,NovaMart Bengaluru Railway Colony,Bengaluru,South
+ST014,NovaMart Chennai Lakeside,Chennai,South
+ST015,NovaMart Hyderabad Airport Road,Hyderabad,South
+ST016,NovaMart Kochi High Street,Kochi,South
+ST017,NovaMart Mumbai Central,Mumbai,West
+ST018,NovaMart Pune Mall Road,Pune,West
+ST019,NovaMart Ahmedabad Tech Park,Ahmedabad,West
+ST020,NovaMart Delhi Market Square,Delhi,North
+ST021,NovaMart Jaipur Railway Colony,Jaipur,North
+ST022,NovaMart Chandigarh Lakeside,Chandigarh,North
+ST023,NovaMart Kolkata Airport Road,Kolkata,East
+ST024,NovaMart Bhubaneswar High Street,Bhubaneswar,East
+ST025,NovaMart Bengaluru Central,Bengaluru,South
+ST026,NovaMart Chennai Mall Road,Chennai,South
+ST027,NovaMart Hyderabad Tech Park,Hyderabad,South
+ST028,NovaMart Kochi Market Square,Kochi,South
+ST029,NovaMart Mumbai Railway Colony,Mumbai,West
+ST030,NovaMart Pune Lakeside,Pune,West
+ST031,NovaMart Online Web Store,Bengaluru,Online
+ST032,NovaMart Mobile App,Bengaluru,Online
